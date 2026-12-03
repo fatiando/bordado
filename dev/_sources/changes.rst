@@ -3,6 +3,39 @@
 Changelog
 =========
 
+Version 0.6.0
+-------------
+
+Released on: 2026/12/03
+
+doi: https://doi.org/10.5281/zenodo.24791597
+
+New features:
+
+- Add option to produce 1D dimensional coordinate arrays in ``grid_coordinates`` by not running :func:`numpy.meshgrid` (`#179 <https://github.com/fatiando/bordado/pull/179>`__)
+
+Documentation:
+
+- Add a link to the AI policy of Fatiando ecosystem (`#161 <https://github.com/fatiando/bordado/pull/161>`__)- Add Santi to ``AUTHORS.md`` (`#165 <https://github.com/fatiando/bordado/pull/165>`__)
+- Improve project description in README and docs index (`#171 <https://github.com/fatiando/bordado/pull/171>`__)
+- Upgrade versions of documentation requirements (`#176 <https://github.com/fatiando/bordado/pull/176>`__)
+- Update docs front page, add links to PyPi, Zenodo, etc (`#177 <https://github.com/fatiando/bordado/pull/177>`__)
+- Update project development status to stable (`#182 <https://github.com/fatiando/bordado/pull/182>`__)
+- Fix order of project authors (`#186 <https://github.com/fatiando/bordado/pull/186>`__)
+
+Maintenance:
+
+- Add testing and support for Python 3.15 and drop for 3.9 (`#175 <https://github.com/fatiando/bordado/pull/175>`__)
+- Only install GMT with conda on GitHub Actions (`#174 <https://github.com/fatiando/bordado/pull/174>`__)
+- Move pytest configuration to pyproject.toml (`#180 <https://github.com/fatiando/bordado/pull/180>`__)
+- Only update dependencies monthly with Dependabot (`#181 <https://github.com/fatiando/bordado/pull/181>`__)
+
+This release contains contributions from:
+
+- Leonardo Uieda
+- Arthur Siqueira-Macedo
+- Santiago Soler
+
 Version 0.5.0
 -------------
 
